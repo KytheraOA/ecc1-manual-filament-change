@@ -10,7 +10,8 @@ There is a known issue with the manual filament change functionality for the Ele
 ## Manual Filament Change
 
 1. Open ElegooSlicer.
-2. Click the **Printer settings** button.
+2. Click the **Printer settings** button. <br> <img width="419" height="242" alt="image" src="https://github.com/user-attachments/assets/7f95cd47-c529-4e72-ab1f-fe349d25c2c5" />
+
 3. Select the **Machine G-code** tab.
 4. Paste this code into the **Change filament G-Code** field: 
 ```
@@ -24,11 +25,11 @@ M600
 ;==========CC_CHANGE_FILAMENT_GCODE_CCE==========
 ```
 5. Make sure `M600` is entered in the **Pause G-code** field.
-6. The settings for **Change filament G-Code** and **Pause G-code** should look like this: <img width="714" height="685" alt="image" src="https://github.com/user-attachments/assets/451ee325-374c-4ab1-8b50-e153d47f7f3a" />
+6. The settings for **Change filament G-Code** and **Pause G-code** should look like this: <br> <img width="714" height="685" alt="image" src="https://github.com/user-attachments/assets/451ee325-374c-4ab1-8b50-e153d47f7f3a" />
 
 7. Save the settings.
 
-8. In **Process** > **Global** > **Multimaterial** settings, Make sure **Enable** is _unchecked_: <img width="418" height="277" alt="image" src="https://github.com/user-attachments/assets/4e652de7-c25f-46c7-a3c2-ec1a6c0de3d2" />
+8. In **Process** > **Global** > **Multimaterial** settings, Make sure **Enable** is _unchecked_: <br> <img width="418" height="277" alt="image" src="https://github.com/user-attachments/assets/4e652de7-c25f-46c7-a3c2-ec1a6c0de3d2" />
 
 9. Run a test print with a small primitive with a filament change added somewhere to verify that it works.
 ---
